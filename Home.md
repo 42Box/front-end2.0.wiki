@@ -1,5 +1,5 @@
 # 🎁 회의록
-- [1주차]()
+- [1주차](https://github.com/42Box/front-end2.0/wiki/1%EC%A3%BC%EC%B0%A8)
 
 # 🎁 설계
 
